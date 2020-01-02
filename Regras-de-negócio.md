@@ -1,7 +1,7 @@
 |Id|Regra|
 |--|-----|
-|RN001|Formato da matrícula dos funcionários deve obedecer a expressão regular: [0-9]{4}|
-|RN002|Formato do código do material deve obedecer a expressão regular: [0-9]{3}[.][0-9]{0-9}|
+|RN001|Formato da matrícula dos funcionários deve obedecer a expressão regular:  [0-9]{4}|
+|RN002|Formato do código do material deve obedecer a expressão regular:  [0-9]{3}[.][0-9]{0-9}|
 |RN003|Não deve ser possível alocar funcionários a projetos finalizados.|
 |RN004|Não deve ser possível alocar materiais a projetos finalizados.|
 |RN005|Ao finalizar um projeto, os materiais restantes devem ser removidos.|
