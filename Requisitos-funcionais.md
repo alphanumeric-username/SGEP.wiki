@@ -1,5 +1,3 @@
-# Requisitos funcionais  
-  
 |Id|Nome|Descrição| 
 |--|----|---------|
 |RFC01|Cadastrar Funcionário|Essa funcionalidade deve permitir o usuário (gerente) fazer o cadastro do funcionário.|
