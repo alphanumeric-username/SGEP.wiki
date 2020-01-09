@@ -12,3 +12,5 @@
 |RF010|Alocar Funcionários à Projetos|Essa funcionalidade deve permitir o usuário (gerente) alocar um funcionário à um determinado projeto.|
 |RF011|Remover Funcionários do Projeto|Essa funcionalidade deve permitir o usuário (gerente) remover um funcionário de um projeto.|
 |RF012|Finalizar Projetos|Essa funcionalidade deve permitir o usuário (gerente) finalizar um projeto.|
+|RF012|Finalizar Projetos|Essa funcionalidade deve permitir o usuário (gerente) finalizar um projeto.|
+|RF012|Finalizar Projetos|Essa funcionalidade deve permitir o usuário (gerente) finalizar um projeto.|
