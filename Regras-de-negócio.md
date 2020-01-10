@@ -34,15 +34,15 @@ Projeto
 Id: Int  
 Nome: String  
 Funcionários: List<Funcionário>  
-Data de inicio: DateTime  
-Data de término: DateTime > Data de inicio  
+Inicio: DateTime  
+Término: DateTime > Data de inicio  
 AlmoxarifadoId: Int  
   
 Almoxarifado  
 Id: Int  
-Materiais: List
+Quantidades: List<QuantidadeMaterial>  
   
-AlmoxarifadoMaterial  
+QuantidadeMaterial  
 AlmoxarifadoId: Int  
 MaterialId:Int  
 Quantidade: Int > 0  
