@@ -1,2 +1,2 @@
 ### Sobre arquivos estáticos  
-Durante o desenvolvimento do projeto, arquivos estáticos (css, javascript etc) serão mantidos no branch [cdn](https://github.com/ChaveDireita/SGEP/tree/cdn) e referenciados no projeto pelo link do arquivo raw do github para garantir a sincronia destes arquivos.
+Durante o desenvolvimento do projeto, arquivos estáticos (css, javascript etc) serão mantidos no branch [cdn](https://github.com/ChaveDireita/SGEP/tree/cdn) e referenciados no projeto pelo link do arquivo raw do github para garantir a sincronia deles nos repositórios locais de cada um.
