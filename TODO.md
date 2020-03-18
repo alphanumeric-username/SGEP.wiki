@@ -1,10 +1,10 @@
--implementar geração do id do material
--" " demissão de funcionário
--melhorar navbar
--implementar mensagens de alerta para ações
--CRUD dos usuários
--implementar permissões
--detalhes movimentações
--detalhes almoxarifado
--consertar detalhes do projeto
--terminar sistema de busca
+-implementar geração do id do material  
+-" " demissão de funcionário  
+-melhorar navbar  
+-implementar mensagens de alerta para ações  
+-CRUD dos usuários  
+-implementar permissões  
+-detalhes movimentações  
+-detalhes almoxarifado  
+-consertar detalhes do projeto  
+-terminar sistema de busca  
